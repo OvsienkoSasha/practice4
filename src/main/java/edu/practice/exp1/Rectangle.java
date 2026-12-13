@@ -1,0 +1,15 @@
+package edu.practice.exp1;
+
+public class Rectangle extends Shape {
+    private final double w, h;
+
+    public Rectangle(double w, double h) {
+        this.w = w;
+        this.h = h;
+    }
+
+    @Override
+    public double area() {
+        return w * h;
+    }
+}
